@@ -29,28 +29,31 @@
         </section>
     </main>
 
-    <df-messenger
-      project-id="agente-ia-7315"
-      agent-id="6d769929-bad2-4ce9-8906-43d678916f8d"
-      language-code="es"
-      max-query-length="-1">
-      <df-messenger-chat-bubble
-       chat-title="Ciro IA">
-      </df-messenger-chat-bubble>
-    </df-messenger>
-    <style>
-      df-messenger {
-        z-index: 999;
-        position: fixed;
-        --df-messenger-font-color: #000;
-        --df-messenger-font-family: Google Sans;
-        --df-messenger-chat-background: #f3f6fc;
-        --df-messenger-message-user-background: #d3e3fd;
-        --df-messenger-message-bot-background: #fff;
-        bottom: 16px;
-        right: 16px;
-      }
-    </style>
+   <df-messenger
+  project-id="agente-ia-7315"
+  agent-id="6d769929-bad2-4ce9-8906-43d678916f8d"
+  language-code="es"
+  max-query-length="-1">
+  
+  <df-messenger-chat-bubble
+   chat-title="Ciro IA"
+   enable-audio-input="true"> </df-messenger-chat-bubble>
+
+</df-messenger>
+
+<style>
+  df-messenger {
+    z-index: 999;
+    position: fixed;
+    --df-messenger-font-color: #000;
+    --df-messenger-font-family: Google Sans;
+    --df-messenger-chat-background: #f3f6fc;
+    --df-messenger-message-user-background: #d3e3fd;
+    --df-messenger-message-bot-background: #fff;
+    bottom: 16px;
+    right: 16px;
+  }
+</style>
 
     <footer>
         <p>&copy; 2025 Proyecto La Isla Misteriosa. Todos los derechos reservados.</p>
